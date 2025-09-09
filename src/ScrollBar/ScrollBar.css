@@ -1,0 +1,17 @@
+.poster{
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 2rem;
+  font-variation-settings:"wdth" 100;
+}
+.wrapper{
+    overflow-x: hidden;
+}
+
+.img{
+  margin: 2rem;
+  height:70rem ;
+  width: 30rem;
+}

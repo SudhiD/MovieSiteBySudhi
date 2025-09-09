@@ -1,0 +1,41 @@
+.poster{
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-variation-settings:"wdth" 100;
+}
+.carousel-item img {
+  height: 730px;       /* adjust as you like */
+  object-fit: cover;   /* keeps image ratio without stretching */
+}
+
+.carousel-inner {
+  max-height: 730px;
+}
+.carousel-item img {
+  object-fit: cover;
+  height: 90%;
+}
+
+.wrapper{
+    height: 25rem;
+    width: 79rem;
+    display: flex;
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
+.wrapper::-webkit-scrollbar{
+    width: 0;
+}
+
+.img{
+    width: 60%;
+}
+
+.wrapper .item{
+    width: 195px;
+    height: 100px;
+    line-height: 100px;
+}
